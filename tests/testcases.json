@@ -1,0 +1,209 @@
+[
+  {
+    "id": "Pos_Fun_0001",
+    "name": "Simple Daily Action",
+    "input": "mama gedhara inne",
+    "expected_output": "මම ගෙදර ඉන්නේ"
+  },
+  {
+    "id": "Pos_Fun_0002",
+    "name": "Present Tense Work Sentence",
+    "input": "api vaeda karanavaa",
+    "expected_output": "අපි වැඩ කරනවා"
+  },
+  {
+    "id": "Pos_Fun_0003",
+    "name": "Future Plan Sentence",
+    "input": "api heta yanavaa",
+    "expected_output": "අපි හෙට යනවා"
+  },
+  {
+    "id": "Pos_Fun_0004",
+    "name": "Polite Request",
+    "input": "karunaakara mata podi udhavvak dhenna",
+    "expected_output": "කරුනාකර මට පොඩි උදව්වක් දෙන්න"
+  },
+  {
+    "id": "Pos_Fun_0005",
+    "name": "Mixed Singlish with English Brand",
+    "input": "mata WhatsApp eken message ekak dhaanna",
+    "expected_output": "මට WhatsApp එකෙන් message එකක් දාන්න"
+  },
+  {
+    "id": "Pos_Fun_0006",
+    "name": "Convert Polite Request",
+    "input": "karuNaakaralaa mata podi udhavvak karanna puLuvandha?",
+    "expected_output": "කරුණාකරලා මට පොඩි උදව්වක් කරන්න පුළුවන්ද?"
+  },
+  {
+    "id": "Pos_Fun_0007",
+    "name": "Currency Format",
+    "input": "Rs. 5343 gevanna",
+    "expected_output": "Rs. 5343 ගෙවන්න"
+  },
+  {
+    "id": "Pos_Fun_0008",
+    "name": "Mixed Singlish with English Term",
+    "input": "Zoom meeting ekak thiyenavaa heta. link eka email karanna.",
+    "expected_output": "Zoom meeting එකක් තියෙනවා හෙට. link එක email කරන්න."
+  },
+  {
+    "id": "Pos_Fun_0009",
+    "name": "Abbreviation Handling",
+    "input": "mage NIC eka scan karalaa PDF ekak vidhihata email karanna.",
+    "expected_output": "mage NIC එක scan කරලා PDF එකක් විදිහට email කරන්න."
+  },
+
+  {
+    "id": "Pos_Fun_0010",
+    "name": "Time Format",
+    "input": "7.30 AM enna",
+    "expected_output": "7.30 AM එන්න"
+  },
+  {
+    "id": "Pos_Fun_0011",
+    "name": "Joined Words",
+    "input": "mamagedharayanavaa",
+    "expected_output": "මමගෙදරයනවා"
+  },
+  {
+    "id": "Pos_Fun_0012",
+    "name": "Places and Common English Words Remain",
+    "input": "api Kurunegala ta trip ekak yamu",
+    "expected_output": "අපි Kurunegala ට trip එකක් යමු"
+  },
+  {
+    "id": "Pos_Fun_0013",
+    "name": "Punctuation Stress",
+    "input": "epaa! oyaata therennee nae?",
+    "expected_output": "එපා! ඔයාට තෙරෙන්නේ නැ?"
+  },
+  {
+    "id": "Pos_Fun_0014",
+    "name": "Long Paragraph Handling",
+    "input": "adha mama office yanna kalin documents tika arrange karaa. passe meeting eka start unaa. eken passe api research part eka discuss karaa. oyaata puluvannam me report eka email karanna. thava tikak time ganna venavaa nam kiyanna.",
+    "expected_output": "අද මම office යන්න කලින් documents ටික arrange කරා. පස්සෙ meeting එක start උනා. එකෙන් පස්සෙ අපි research part එක discuss කරා. ඔයාට පුලුවන්නම් මෙ report එක email කරන්න. තව ටිකක් time ගන්න වෙනවා නම් කියන්න."
+  },
+  {
+    "id": "Pos_Fun_0015",
+    "name": "Convert Negative Sentence",
+    "input": "mama ehema karannee naehae.",
+    "expected_output": "මම එහෙම කරන්නේ නැහැ."
+  },
+  {
+    "id": "Pos_Fun_0016",
+    "name": "Polite Suggestion Sentence",
+    "input": "oyaata puluvannam heta kalin enna.",
+    "expected_output": "ඔයාට පුලුවන්නම් හෙට කලින් එන්න."
+  },
+  {
+    "id": "Pos_Fun_0017",
+    "name": "Mixed Singlish with Work Context",
+    "input": "mama project eka complete karaa saha report eka submit karaa.",
+    "expected_output": "මම project එක complete කරා සහ report එක submit කරා."
+  },
+  {
+    "id": "Pos_Fun_0018",
+    "name": "Question with Time Reference",
+    "input": "oya kavadhdha ennee?",
+    "expected_output": "ඔය කවද්ද එන්නේ?"
+  },
+  {
+    "id": "Pos_Fun_0019",
+    "name": "Short Warning Sentence",
+    "input": "hari parissamen inna",
+    "expected_output": "හරි පරිස්සමෙන් ඉන්න"
+  },
+  {
+    "id": "Pos_Fun_0020",
+    "name": "Mixed Singlish with Office Context",
+    "input": "adha office eka close nam work from home karanna",
+    "expected_output": "අද office එක close නම් work from home කරන්න"
+  },
+  {
+    "id": "Pos_Fun_0021",
+    "name": "Long Paragraph with Actions",
+    "input": "adha api udheeta naegitalaa breakfast gaththaa. passe office giyaa. eken passe meeting eka thibunaa. meeting eka ivara velaa api project work patan gaththaa saha evening venakan vaeda karaa.",
+    "expected_output": "අද අපි උදේට නැගිටලා breakfast ගත්තා. පස්සෙ office ගියා. එකෙන් පස්සෙ meeting එක තිබුනා. meeting එක ඉවර වෙලා අපි project work පටන් ගත්තා සහ evening වෙනකන් වැඩ කරා."
+  },
+  {
+    "id": "Pos_Fun_0022",
+    "name": "Long Mixed Numeric and Text Paragraph",
+    "input": "adha api 10KM vithara walk kalaa. passee lunch gaththaa. time eka 1.30 PM vithara. ee nisaa api podi rest ekak gaththaa. passe vaeda patan gaththaa.",
+    "expected_output": "අද අපි 10KM විතර walk කලා. පස්සේ lunch ගත්තා. time එක 1.30 PM විතර. ඒ නිසා අපි පොඩි rest එකක් ගත්තා. පස්සෙ වැඩ පටන් ගත්තා."
+  },
+  {
+    "id": "Pos_Fun_0023",
+    "name": "Convert Long Paragraph with Daily Language",
+    "input": "mama gedhara inne davasaka. adha udhaesanayedhi apee family ekka kathaa kala. passe mama office yanna hadhaagena bus eka gaththaa. traffic thibuna nisaa podi parakkuvak unaa. namuth mama meeting eka miss kalee naehae. ehema thiyedhdhi api heta trip ekak plan karala inne.",
+    "expected_output": "මම ගෙදර ඉන්නේ ඩවසක. අද උදැසනයෙදි අපේ family එක්ක කතා කල. පස්සෙ මම office යන්න හදාගෙන bus එක ගත්තා. traffic තිබුන නිසා පොඩි පරක්කුවක් උනා. නමුත් මම meeting එක miss කලේ නැහැ. එහෙම තියෙද්දි අපි හෙට trip එකක් plan කරල ඉන්නේ."
+  },
+
+  {
+    "id": "Pos_UI_0001",
+    "name": "Real-time Sinhala Output Update",
+    "input": "mama gedhara yanavaa",
+    "expected_output": "මම ගෙදර යනවා"
+  },
+
+  {
+    "id": "Neg_Fun_0001",
+    "name": "Wrong Tense Spelling",
+    "input": "mama padam karanva",
+    "expected_output": "මම පාඩම් කරනවා"
+  },
+  {
+    "id": "Neg_Fun_0002",
+    "name": "Missing Word Boundaries",
+    "input": "mataeekaepaa",
+    "expected_output": "මට ඒක එපා"
+  },
+  {
+    "id": "Neg_Fun_0009",
+    "name": "Slang and Informal Sentence",
+    "input": "adoo machan adha wada hari amarui kiyala hithenavaa mokada system eka slow",
+    "expected_output": "අඩෝ මචං අද වැඩ හරි අමරුයි කියලා හිතෙනවා මොකද system එක slow"
+  },
+  {
+    "id": "Neg_Fun_0004",
+    "name": "Informal Spoken Spelling",
+    "input": "oya mokakdha karanne dan",
+    "expected_output": "ඔයා මොකක්ද කරන්නේ දැන්"
+  },
+  {
+    "id": "Neg_Fun_0005",
+    "name": "Abbreviation Overload",
+    "input": "OTP, QR, CVV, PIN okda?",
+    "expected_output": "OTP, QR, CVV, PIN ok ද?"
+  },
+  {
+    "id": "Neg_Fun_0006",
+    "name": "Mixed English Grammar",
+    "input": "Today mama office yannavaa but I am not sure traffic thiyenavaa",
+    "expected_output": "Today මම office යන්නවා but I am not sure traffic තියෙනවා"
+  },
+  {
+    "id": "Neg_Fun_0007",
+    "name": "No Spaces Long Joined String",
+    "input": "apihetaofisyannakalinreportsakaskaraa",
+    "expected_output": "අපි හෙට ඔෆිස් යන්න කලින් රිපෝර්ට් සකස් කරා"
+  },
+  {
+    "id": "Neg_Fun_0008",
+    "name": "Long Unstructured Paragraph",
+    "input": "adha mama gedhara innwa heta api koheda ynne kiyala discus karanna ada ape gedara enna",
+    "expected_output": "අද මම ගෙදර ඉන්නවා. හෙට අපි කොහෙද යන්නේ කියලා discuss කරන්න අද අපේ ගෙදර එන්න"
+  },
+  {
+    "id": "Neg_Fun_0009",
+    "name": "Long Repeated Words",
+    "input": "hari hari hari hari hari lassanai lassanai lassanai api yamu yamu yamu gedhara",
+    "expected_output": "හරි හරි හරි හරි හරි ලස්සනායි ලස්සනායි ලස්සනායි අපි යමු යමු යමු ගෙදර"
+  },
+  {
+    "id": "Neg_Fun_0010",
+    "name": "Long Numeric and Unit Mix",
+    "input": "adha ude time eka 7.30 AM vithara api 25 km travel kalaa saha Rs. 15000 viyadham una namuth api sathutin ikmanin gedar awa",
+    "expected_output": "අද උදේ time එක 7.30 AM විතර. අපි 25 km travel කළා සහ Rs. 15000 වියදම් උනා. නමුත් අපි සතුටින් ඉක්මනින් ගෙදර ආවා"
+  }
+]
